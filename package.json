@@ -1,0 +1,25 @@
+{
+  "name": "typescript-fundamentals",
+  "version": "1.0.0",
+  "description": "Repo for the Pluralsight course TypeScript Fundamentals",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/scg984261/typescript-fundamentals.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/scg984261/typescript-fundamentals/issues"
+  },
+  "homepage": "https://github.com/scg984261/typescript-fundamentals#readme",
+  "devDependencies": {
+    "typescript": "^5.9.2"
+  }
+}
